@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "ChatSunucusu\\ChatSunucusu.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ChatIstemcisi\\ChatIstemcisi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

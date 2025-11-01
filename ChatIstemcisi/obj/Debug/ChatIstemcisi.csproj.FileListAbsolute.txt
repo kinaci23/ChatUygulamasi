@@ -1,0 +1,10 @@
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.csproj.AssemblyReference.cache
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.Form1.resources
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.Properties.Resources.resources
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.csproj.GenerateResource.cache
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.csproj.CoreCompileInputs.cache
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\bin\Debug\ChatIstemcisi.exe.config
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\bin\Debug\ChatIstemcisi.exe
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\bin\Debug\ChatIstemcisi.pdb
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.exe
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatIstemcisi\obj\Debug\ChatIstemcisi.pdb

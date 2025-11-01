@@ -1,0 +1,7 @@
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\bin\Debug\ChatSunucusu.exe.config
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\bin\Debug\ChatSunucusu.exe
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\bin\Debug\ChatSunucusu.pdb
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\obj\Debug\ChatSunucusu.csproj.AssemblyReference.cache
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\obj\Debug\ChatSunucusu.csproj.CoreCompileInputs.cache
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\obj\Debug\ChatSunucusu.exe
+C:\Users\Arda\Desktop\ChatUygulamasi\ChatSunucusu\obj\Debug\ChatSunucusu.pdb
